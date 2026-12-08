@@ -1,6 +1,6 @@
 # These libraries provide common css styling shared across all nics Drupal sites
 global-styling:
-  version: 1.x
+  version: 11.1.1
   css:
     base:
       css/1_base/normalize.css: { minified: true, weight: -100 }
