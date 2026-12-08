@@ -4,21 +4,21 @@
  */
 
 /* eslint-disable */
-(function ($) {
+(function ($, Drupal, once) {
   Drupal.behaviors.nicsdruOriginsRemoveEmptyTags = {
     attach: function attach(context) {
       $(once('emptyTags', 'p', context))
         // eslint-disable-next-line
         .filter(function () {
           return (
-            $.trim(
-              $(this)
-                .html()
-                // eslint-disable-next-line
-                .replace(/&nbsp;/g, '')) === ''
+            $(this)
+              .html()
+              // eslint-disable-next-line
+              .replace(/&nbsp;/g, '')
+              .trim() === ''
           );
         })
         .remove();
     },
   };
-})(jQuery, once);
+})(jQuery, Drupal, once);

@@ -1,1 +1,1 @@
-(function($){Drupal.behaviors.nicsdruOriginsRemoveEmptyTags={attach:function attach(context){$(once("emptyTags","p",context)).filter(function(){return $.trim($(this).html().replace(/&nbsp;/g,""))===""}).remove()}}})(jQuery,once);
+(function($,Drupal,once){Drupal.behaviors.nicsdruOriginsRemoveEmptyTags={attach:function attach(context){$(once("emptyTags","p",context)).filter(function(){return $(this).html().replace(/&nbsp;/g,"").trim()===""}).remove()}}})(jQuery,Drupal,once);
